@@ -2,27 +2,22 @@
   "name": "promise-skills",
   "owner": { "name": "Promise Bio" },
   "version": "1.0.0",
-  "description": "Promise Bio shared Claude skills — each plugin lives in its own git repo.",
+  "description": "Promise Bio shared Claude skills — each plugin lives in its own tool repo.",
   "plugins": [
     {
       "name": "polo",
       "description": "Query and manage proteomics data — sources, cohorts, MS runs, pipeline versions, params, and S3 file status.",
-      "source": { "source": "github", "repo": "Promise-Bio/polo-skill", "ref": "main" }
+      "source": { "source": "github", "repo": "Promise-Bio/polo", "ref": "main" }
     },
     {
       "name": "vasco",
       "description": "Monitor and manage Cook pipeline tasks on AWS — view logs, check status, handle failures, restart tasks.",
-      "source": { "source": "github", "repo": "Promise-Bio/vasco-skill", "ref": "main" }
+      "source": { "source": "github", "repo": "Promise-Bio/vasco", "ref": "main" }
     },
     {
-      "name": "run-commands",
-      "description": "Run Cook pipeline stages locally or remotely with proper safety checks and command formatting.",
-      "source": { "source": "github", "repo": "Promise-Bio/run-commands-skill", "ref": "main" }
-    },
-    {
-      "name": "stackoverflow",
-      "description": "Search and browse the PromiseBio internal Stack Overflow Teams knowledge base.",
-      "source": { "source": "github", "repo": "Promise-Bio/stackoverflow-skill", "ref": "main" }
+      "name": "cook",
+      "description": "Cook pipeline helpers — run pipeline stages safely (local/remote) and search the internal Stack Overflow knowledge base.",
+      "source": { "source": "github", "repo": "Promise-Bio/cook", "ref": "main" }
     }
   ]
 }
